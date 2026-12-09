@@ -16,3 +16,4 @@ git restore arquivo Desfaz alterações não commitadas
 git branch / git checkout nome Lista / troca de branch
 treino 1
 treino 2
+treino 3
