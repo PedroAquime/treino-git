@@ -17,3 +17,4 @@ git branch / git checkout nome Lista / troca de branch
 treino 1
 treino 2
 treino 3
+treino diff 1
